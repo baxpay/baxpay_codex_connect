@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "baxpay",
+  "version": "1.0.1",
+  "description": "Add BaxPay payments to a shop, a site or an app, and try them with test cards in the sandbox. It never moves real money.",
+  "author": { "name": "BaxPay", "email": "developers@baxpay.com", "url": "https://baxpay.com" },
+  "homepage": "https://docs.baxpay.com",
+  "repository": "https://github.com/baxpay/baxpay_codex_connect",
+  "license": "MIT",
+  "keywords": ["payments", "checkout", "refunds", "webhooks", "sandbox"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/connect/SKILL.md",
+      "interface": {
+        "displayName": "BaxPay",
+        "shortDescription": "Add payments, and try them with test cards",
+        "longDescription": "Ask for payments in your shop, your site or your app. The assistant reads BaxPay's current guides, writes the code, and tries it in the sandbox: a card that is declined, one that pays, a refund. It also finds why a call was refused, an order stays unpaid or a webhook doesn't arrive. With a test key everything is simulated. With a live key it can only look at payments.",
+        "developerName": "BaxPay",
+        "category": "Developer Tools",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://baxpay.com",
+        "privacyPolicyURL": "https://baxpay.com/en/legal/privacy/",
+        "termsOfServiceURL": "https://baxpay.com/en/legal/terms/",
+        "defaultPrompt": [
+          "Add BaxPay checkout to this shop, then try a card that is declined and one that pays.",
+          "My call to create a BaxPay checkout is refused. Find out why.",
+          "An order is paid at BaxPay but not in my shop. What happened?"
+        ],
+        "brandColor": "#7D13D8",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

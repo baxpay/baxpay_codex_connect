@@ -1,0 +1,12 @@
+{
+  "name": "baxpay",
+  "interface": { "displayName": "BaxPay" },
+  "plugins": [
+    {
+      "name": "baxpay",
+      "source": { "source": "local", "path": "./baxpay" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}
