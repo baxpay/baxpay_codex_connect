@@ -9,7 +9,7 @@ Compare what BaxPay recorded with what the project's code does: one alone mislea
 
 Use `check_connection` first. The tools have a key of their own: it must be of the same mode as the project's, and of the same business. If the project's calls are not in `find_api_requests`, it isn't.
 
-Don't open the file that holds the project's key, such as `.env`: what you read is in the conversation. Look for the names of its settings only (`grep -o '^[A-Z0-9_]*' .env`), and let the program read it, for example with `node --env-file=.env server.js`.
+Don't open or search the file that holds the project's key, such as `.env`: what you read is in the conversation, and a search tool shows the whole line, with the key in it. For the names of its settings only, run this command in the terminal, as it is: `grep -o '^[A-Z0-9_]*' .env`. Let the program read the file, for example with `node --env-file=.env server.js`.
 
 ## An error from the API
 
